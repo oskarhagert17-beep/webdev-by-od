@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Webdev by OD</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1 class="logo">Webdev by <span>OD</span></h1>
+      <nav class="nav">
+        <a href="#services">Palvelut</a>
+        <a href="#pricing">Hinta</a>
+        <a href="#contact">Yhteystiedot</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <h2>Teen moderneja ja nopeita nettisivuja pienyrittäjille edullisesti ja nopeasti.</h2>
+      <p>Rakennan sivut, jotka näyttävät hyvältä ja toimivat kaikilla laitteilla.</p>
+      <a href="#contact" class="btn">Pyydä tarjous</a>
+    </div>
+  </section>
+
+  <section id="services" class="services">
+    <div class="container">
+      <h2>Palvelut</h2>
+      <div class="service-grid">
+        <div class="service-card">
+          <h3>Nettisivut yrityksille</h3>
+          <p>Laadukkaat ja responsiiviset sivut, jotka erottavat yrityksesi kilpailijoista.</p>
+        </div>
+        <div class="service-card">
+          <h3>Verkkokaupat</h3>
+          <p>Modernit ja helppokäyttöiset verkkokaupat, jotka tuovat myyntiä.</p>
+        </div>
+        <div class="service-card">
+          <h3>Hakukoneoptimointi</h3>
+          <p>Varmistan, että sivusi löytyy Googlesta ja saa näkyvyyttä.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="pricing">
+    <div class="container">
+      <h2>Hinta</h2>
+      <p class="price">Nettisivut yrityksille alkaen <strong>149.99 €</strong></p>
+      <p>Pyydä yksilöllinen tarjous tarpeidesi mukaan.</p>
+      <a href="#contact" class="btn">Ota yhteyttä</a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container">
+      <h2>Ota yhteyttä</h2>
+      <p>Sähköposti: <a href="mailto:oskarhagert17@gmail.com">oskarhagert17@gmail.com</a></p>
+      <p>Puhelin: <a href="tel:0442417938">044 241 7938</a></p>
+
+      <form id="contact-form">
+        <input type="text" name="name" placeholder="Nimesi" required />
+        <input type="email" name="email" placeholder="Sähköpostisi" required />
+        <textarea name="message" placeholder="Kirjoita viesti..." required></textarea>
+        <button type="submit" class="btn">Lähetä</button>
+        <p id="form-result"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Webdev by OD — Kaikki oikeudet pidätetään.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
